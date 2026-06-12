@@ -116,7 +116,7 @@ const ShellsFashion = () => {
     const items = cart.map(item => `${item.name} (x${item.quantity}) - MZN ${(item.price * item.quantity).toLocaleString()}`).join('\n');
     const total = `Total: MZN ${cartTotal.toLocaleString()}`;
     const message = `Olá! Gostaria de comprar:\n\n${items}\n\n${total}`;
-    window.open(`https://wa.me/258879992762?text=${encodeURIComponent(message)}`, '_blank');
+    window.open(`https://wa.me/258844182718?text=${encodeURIComponent(message)}`, '_blank');
     setCart([]);
   };
 
@@ -339,8 +339,8 @@ const ShellsFashion = () => {
       <header className="header-premium">
         <div className="header-wrapper">
           <div className="logo-section" onClick={() => { setCurrentPage('home'); setSearchTerm(''); setSelectedCategory('Todos'); }}>
-            <h1 className="logo-text">✨ Shells Fashion</h1>
-            <p className="logo-subtitle">Elegance & Femininity</p>
+            <h1 className="logo-text">✨ Blessed Store</h1>
+            <p className="logo-subtitle">Os melhores artigos</p>
           </div>
 
           <nav className="nav-menu">
@@ -359,10 +359,10 @@ const ShellsFashion = () => {
           </nav>
 
           <div className="contact-info">
-            <a href="tel:+258847052762" className="contact-badge" title="Ligar">
+            <a href="tel:+258844182718" className="contact-badge" title="Ligar">
               <span className="badge-icon">📞</span>
             </a>
-            <a href="https://wa.me/258879992762" className="contact-badge whatsapp" target="_blank" rel="noopener noreferrer" title="WhatsApp">
+            <a href="https://wa.me/258844182718" className="contact-badge whatsapp" target="_blank" rel="noopener noreferrer" title="WhatsApp">
               <span className="badge-icon">💬</span>
             </a>
           </div>
@@ -376,8 +376,8 @@ const ShellsFashion = () => {
           <section className="hero-section">
             <div className="hero-content">
               <h2 className="hero-title">Descobra Elegância e Estilo</h2>
-              <p className="hero-subtitle">Coleção premium de moda para mulheres sofisticadas</p>
-              <p className="hero-location">📍 Maputo - KHONGOLOTE | 🌟 Frete Grátis</p>
+              <p className="hero-subtitle">Coleção premium de moda, acessorios e muito mais</p>
+              <p className="hero-location">📍 Maputo - Albazine | 🌟 Frete Grátis</p>
             </div>
             <div className="hero-animation">
               <div className="float-box"></div>
@@ -451,13 +451,12 @@ const ShellsFashion = () => {
             <div className="footer-content">
               <div className="footer-col">
                 <h4>📞 Contactos</h4>
-                <p>Tel: +258 847052762</p>
-                <p>WhatsApp: +258 879992762</p>
-                <p>📍 Maputo - KHONGOLOTE</p>
+                <p>WhatsApp: +258 844182718</p>
+                <p>📍 Maputo - ALBAZINE</p>
               </div>
               <div className="footer-col">
                 <h4>ℹ️ Sobre</h4>
-                <p>Shells Fashion Elegance - Sua boutique online premium de moda e estilo.</p>
+                <p>BLESSED STORE - Sua boutique online premium de moda, acessorios e estilo.</p>
               </div>
               <div className="footer-col">
                 <h4>🌐 Redes Sociais</h4>
@@ -465,7 +464,7 @@ const ShellsFashion = () => {
               </div>
             </div>
             <div className="footer-bottom">
-              <p>&copy; 2024 Shells Fashion Elegance. Todos os direitos reservados.</p>
+              <p>&copy; 2024 BLESSED STORE. Todos os direitos reservados.</p>
             </div>
           </footer>
         </div>
@@ -548,7 +547,7 @@ const ShellsFashion = () => {
                 />
               </div>
               <div className="profile-info">
-                <h2 className="profile-name">Shells Fashion Elegance</h2>
+                <h2 className="profile-name">Blessed Store</h2>
                 <p className="profile-role">👑 Boutique Premium de Moda</p>
               </div>
             </div>
@@ -556,18 +555,17 @@ const ShellsFashion = () => {
             <div className="profile-details">
               <div className="detail-section">
                 <h3>📍 Localização</h3>
-                <p>Maputo - KHONGOLOTE, Moçambique</p>
+                <p>Maputo - ALBAZINE, Moçambique</p>
               </div>
 
               <div className="detail-section">
                 <h3>📞 Contactos</h3>
-                <p>☎️ Tel: +258 847052762</p>
-                <p>💬 WhatsApp: +258 879992762</p>
+                <p>💬 WhatsApp: +258 844182718</p>
               </div>
 
               <div className="detail-section">
                 <h3>ℹ️ Sobre a Loja</h3>
-                <p>Bem-vinda à Shells Fashion Elegance, sua boutique online premium dedicada a mulheres sofisticadas que buscam elegância, qualidade e estilo único. Oferecemos coleções exclusivas de roupas, acessórios e calçados premium.</p>
+                <p>Bem-vinda à BLESSED STORE, sua boutique online premium dedicada a mulheres sofisticadas que buscam elegância, qualidade e estilo único. Oferecemos coleções exclusivas de roupas, acessórios e calçados premium.</p>
               </div>
 
               <div className="detail-section">
